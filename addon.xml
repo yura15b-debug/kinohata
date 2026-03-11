@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.kinohata" name="KinoHata" version="0.0.2" provider-name="Developer">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <!-- Додаємо залежності для парсингу сайтів -->
+    <import addon="script.module.requests" version="2.25.1"/>
+    <import addon="script.module.beautifulsoup4" version="4.9.3"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="uk_UA">Агрегатор українських фільмів</summary>
+    <description lang="uk_UA">Аддон для перегляду фільмів з сайту Uakino.best.</description>
+    <platform>all</platform>
+  </extension>
+</addon>

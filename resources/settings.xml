@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+    <category label="Основні">
+        <setting id="use_tmdb" label="Використовувати TMDB (постери, рейтинг, фон)" type="bool" default="true"/>
+        <setting id="tmdb_api_key" label="TMDB API Key" type="text" default="341498b39a3f2182283a37885b31f71d"/>
+        <setting id="tmdb_lang" label="Мова TMDB" type="text" default="uk"/>
+    </category>
+</settings>
